@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T00:08:13.252490+00:00",
+ "generated_at": "2026-12-08T06:03:56.960558+00:00",
  "sources": {
   "nosc": {
    "page_error_managed-system-international-education": "HTTPSConnectionPool(host='www.education.gov.au', port=443): Read timed out. (read timeout=120)",
@@ -64,8 +64,8 @@
    ],
    "resources": [
     {
-     "name": "BP0019 Number of Temporary visa holders in Australia at 2026-09-30",
-     "modified": "2026-10-20T23:29:45.336063"
+     "name": "BP0019 Number of Temporary visa holders in Australia at 2026-10-31",
+     "modified": "2026-12-07T03:49:38.600019"
     },
     {
      "name": "Temporary visa holders in Australia Resources",
