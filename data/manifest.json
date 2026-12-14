@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T07:30:16.547423+00:00",
+ "generated_at": "2026-12-14T07:44:57.365839+00:00",
  "sources": {
   "nosc": {
    "page_error_managed-system-international-education": "HTTPSConnectionPool(host='www.education.gov.au', port=443): Read timed out. (read timeout=120)",
@@ -30,8 +30,8 @@
    "ckan_nonjson_au/api/3/action/package_search": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nne"
   },
   "homeaffairs_temp_entrants": {
-   "ckan_err_ta/api/3/action/package_search": "HTTPSConnectionPool(host='data.gov.au', port=443): Read timed out. (read timeout=60)",
-   "ckan_nonjson_au/api/3/action/package_search": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n  <head>\n    <meta charset=\"utf-8\" />\n<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nne"
+   "query": "temporary entrants visa holders",
+   "packages": []
   },
   "ncver": {
    "page_error_trainees-2025-december-quarter": "HTTPSConnectionPool(host='www.ncver.edu.au', port=443): Read timed out. (read timeout=120)",
