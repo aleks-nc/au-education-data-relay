@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:28:47.099796+00:00",
+ "generated_at": "2026-12-16T23:58:24.765898+00:00",
  "sources": {
   "nosc": {
    "page_error_managed-system-international-education": "HTTPSConnectionPool(host='www.education.gov.au', port=443): Read timed out. (read timeout=120)",
@@ -23,7 +23,7 @@
    ],
    "parsed": "abs_unemployment_monthly",
    "points": 48,
-   "latest": "Oct 2026=4.9"
+   "latest": "Nov 2026=4.8"
   },
   "homeaffairs_student_visas": {
    "query": "student visas",
