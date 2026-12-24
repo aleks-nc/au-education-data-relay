@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T22:51:10.918634+00:00",
+ "generated_at": "2026-12-24T22:47:24.607631+00:00",
  "sources": {
   "nosc": {
    "page_error_managed-system-international-education": "HTTPSConnectionPool(host='www.education.gov.au', port=443): Read timed out. (read timeout=120)",
@@ -11,64 +11,16 @@
    "candidates": 0
   },
   "abs_labour_force": {
-   "page": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
-   "links_found": 63,
-   "table1": true,
-   "sheets": [
-    "Index",
-    "Data1",
-    "Data2",
-    "Data3",
-    "Enquiries"
-   ],
-   "parsed": "abs_unemployment_monthly",
-   "points": 48,
-   "latest": "Nov 2026=4.8"
+   "error": "503 Server Error: Service Temporarily Unavailable for url: https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release",
+   "trace": "  r.raise_for_status()\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release\n"
   },
   "homeaffairs_student_visas": {
-   "query": "student visas",
-   "packages": [
-    "student-visas",
-    "international-student-data",
-    "nsw-3-13947-win-for-nsw-on-international-student-visas",
-    "cricos",
-    "nsw-nsw-education-international-students-enrolled-in-nsw-public-schools"
-   ],
-   "resources": [
-    {
-     "name": "BP0015 Student visa grant rates at 2026-11-30",
-     "modified": "2026-12-22T21:24:26.492784"
-    },
-    {
-     "name": "BP0015 Student visas granted report at 2026-11-30",
-     "modified": "2026-12-22T21:22:07.325204"
-    },
-    {
-     "name": "BP0015 Student visas lodged report at 2026-11-30",
-     "modified": "2026-12-22T21:18:52.707995"
-    },
-    {
-     "name": "Student visa program Resources",
-     "modified": "2025-07-03T06:43:18.566661"
-    }
-   ]
+   "ckan_nonjson_ta/api/3/action/package_search": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"MobileOptimized\" content=\"width\" />\n    <meta name=\"Ha",
+   "ckan_nonjson_au/api/3/action/package_search": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"MobileOptimized\" content=\"width\" />\n    <meta name=\"Ha"
   },
   "homeaffairs_temp_entrants": {
-   "query": "temporary entrants visa holders",
-   "packages": [
-    "temporary-entrants-visa-holders",
-    "department-of-human-services-annual-report"
-   ],
-   "resources": [
-    {
-     "name": "BP0019 Number of Temporary visa holders in Australia at 2026-11-30",
-     "modified": "2026-12-22T21:38:42.195827"
-    },
-    {
-     "name": "Temporary visa holders in Australia Resources",
-     "modified": "2025-07-03T06:40:16.800639"
-    }
-   ]
+   "ckan_nonjson_ta/api/3/action/package_search": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"MobileOptimized\" content=\"width\" />\n    <meta name=\"Ha",
+   "ckan_nonjson_au/api/3/action/package_search": "<!DOCTYPE html>\n<html lang=\"en\" dir=\"ltr\">\n\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"MobileOptimized\" content=\"width\" />\n    <meta name=\"Ha"
   },
   "ncver": {
    "page_error_trainees-2025-december-quarter": "HTTPSConnectionPool(host='www.ncver.edu.au', port=443): Read timed out. (read timeout=120)",
