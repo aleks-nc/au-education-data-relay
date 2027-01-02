@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:28:24.517858+00:00",
+ "generated_at": "2027-01-01T23:30:15.558032+00:00",
  "sources": {
   "nosc": {
    "page_error_managed-system-international-education": "HTTPSConnectionPool(host='www.education.gov.au', port=443): Read timed out. (read timeout=120)",
